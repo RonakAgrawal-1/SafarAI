@@ -39,3 +39,6 @@ Frontend runs on `http://localhost:5173`.
 ## Notes
 - V1 is DB-driven only (no external flight APIs).
 - Booking/payment is off-platform via redirect URL.
+
+# SafarAI
+Har Safar Ho Smart
