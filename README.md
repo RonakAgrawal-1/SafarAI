@@ -1,2 +1,2 @@
 # SafarAI
-Safar ho smart
+Har Safar Ho Smart
