@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Java
+backend/target/
+backend/.idea/
+
+# Env
+.env
+*.local

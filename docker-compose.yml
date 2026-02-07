@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: safarai-postgres
+    environment:
+      POSTGRES_DB: safarai
+      POSTGRES_USER: safarai
+      POSTGRES_PASSWORD: safarai
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
